@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/docs/" />
+  <Folder Name="/infra/" />
+  <Folder Name="/services/" />
+  <Folder Name="/services/sales/" />
+  <Folder Name="/services/sales/src/">
+    <Project Path="VOEConsulting.Retail.Sales.Api/VOEConsulting.Retail.Sales.Api.csproj" />
+    <Project Path="VOEConsulting.Retail.Sales.Application/VOEConsulting.Retail.Sales.Application.csproj" />
+    <Project Path="VOEConsulting.Retail.Sales.Domain/VOEConsulting.Retail.Sales.Domain.csproj" />
+    <Project Path="VOEConsulting.Retail.Sales.Infrastructure/VOEConsulting.Retail.Sales.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/services/sales/tests/" />
+</Solution>
